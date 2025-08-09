@@ -1,3 +1,36 @@
-'Anime Source Files'/*
-'Final videos'/*
-venv/*
+/Anime Source Files/
+/Final videos/
+/venv/
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.env/
+env/
+build/
+dist/
+*.egg-info/
+.eggs/
+.pytest_cache/
+.coverage
+htmlcov/
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+.DS_Store
+Thumbs.db
+*.log
+
+# Ignore video files anywhere
+*.mkv
+*.mp4
+*.avi
+*.mov
+*.flv
+*.ts
+*.webm
+
+# Subtitle files
+*.srt
+*.ass
